@@ -1,0 +1,19 @@
+{
+    "risk_management": {
+        "max_daily_trades": 5,
+        "stop_loss_atr_multiplier": 1.5,
+        "take_profit_atr_multiplier": 2.5,
+        "position_size_pct": 1.0
+    },
+    "signal_filters": {
+        "min_confidence": 0.6,
+        "avoid_news_events": true,
+        "trading_sessions": ["London", "NY", "Overlap"],
+        "min_volatility": 0.001
+    },
+    "technical_levels": {
+        "support_resistance_tolerance": 0.0005,
+        "min_touches": 2,
+        "lookback_period": 20
+    }
+}
